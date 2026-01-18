@@ -1,0 +1,5 @@
+# Version minimale pour fonctionnement de base
+paho-mqtt==1.6.1
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
